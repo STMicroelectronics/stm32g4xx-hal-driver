@@ -184,7 +184,7 @@ ErrorStatus LL_I2C_Init(I2C_TypeDef *I2Cx, const LL_I2C_InitTypeDef *I2C_InitStr
   LL_I2C_DisableOwnAddress1(I2Cx);
   LL_I2C_SetOwnAddress1(I2Cx, I2C_InitStruct->OwnAddress1, I2C_InitStruct->OwnAddrSize);
 
-  /* OwnAdress1 == 0 is reserved for General Call address */
+  /* OwnAddress1 == 0 is reserved for General Call address */
   if (I2C_InitStruct->OwnAddress1 != 0U)
   {
     LL_I2C_EnableOwnAddress1(I2Cx);

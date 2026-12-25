@@ -24,7 +24,7 @@
                   ##### How to use this driver #####
  ===============================================================================
  [..]
-    The I2S HAL driver can be used as follow:
+    The I2S HAL driver can be used as follows:
 
     (#) Declare a I2S_HandleTypeDef handle structure.
     (#) Initialize the I2S low level resources by implement the HAL_I2S_MspInit() API:

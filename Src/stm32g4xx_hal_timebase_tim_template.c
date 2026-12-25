@@ -4,8 +4,8 @@
   * @author  MCD Application Team
   * @brief   HAL time base based on the hardware TIM Template.
   *
-  *          This file override the native HAL time base functions (defined as weak)
-  *          the TIM time base:
+  *          This file overrides the native HAL time base functions (defined as weak)
+  *          to use the TIM time base:
   *           + Initializes the TIM peripheral to generate a Period elapsed Event each 1ms
   *           + HAL_IncTick is called inside HAL_TIM_PeriodElapsedCallback ie each 1ms
   ******************************************************************************
@@ -109,8 +109,8 @@ HAL_StatusTypeDef HAL_InitTick(uint32_t TickPriority)
   /* Initialize TIM6 */
   TimHandle.Instance = TIM6;
 
-  /* Initialize TIMx peripheral as follow:
-  + Period = [(TIM6CLK/1000) - 1]. to have a (1/1000) s time base.
+  /* Initialize TIMx peripheral as follows:
+  + Period = [(TIM6CLK/1000) - 1] to have a (1/1000) s time base.
   + Prescaler = (uwTimclock/1000000 - 1) to have a 1MHz counter clock.
   + ClockDivision = 0
   + Counter direction = Up
